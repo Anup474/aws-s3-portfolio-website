@@ -1,58 +1,26 @@
 
 # AWS S3 Portfolio Website 🚀
 
-A responsive personal portfolio website built with HTML, CSS, and JavaScript,
-hosted on Amazon S3 with automated CI/CD deployment using GitHub Actions.
+A responsive personal portfolio hosted on Amazon S3 and delivered through CloudFront with HTTPS.
 
 ## 🌐 Live Website
 
-**AWS S3 Website:**  
-Add your S3 website URL here
+**Portfolio:** https://d1wu2rgrc5nfe0.cloudfront.net
 
-**GitHub Repository:**  
-https://github.com/Anup474/aws-s3-portfolio-website
+**GitHub:** https://github.com/Anup474/aws-s3-portfolio-website
 
----
+## 🛠️ Technologies
 
-## 📌 About the Project
-
-This project is a personal developer portfolio designed to showcase my
-technical skills, projects, AWS cloud knowledge, and software development
-experience.
-
-The website is hosted on Amazon S3 and uses GitHub Actions to automatically
-deploy new changes to the S3 bucket whenever code is pushed to the `main`
-branch.
-
----
-
-## 🛠️ Technologies Used
-
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-
-### AWS Cloud
+- HTML, CSS, JavaScript
 - Amazon S3
+- Amazon CloudFront
 - AWS IAM
-- Amazon CloudWatch
-- Amazon EC2
-
-### DevOps / CI/CD
-- Git
-- GitHub
-- GitHub Actions
-- CI/CD
-
-
----
+- Git & GitHub
+- GitHub Actions (CI/CD)
 
 ## ⚙️ CI/CD Workflow
 
-The project uses GitHub Actions to automate deployment.
-
-
+```text
 Developer
     |
     | git push
@@ -62,9 +30,12 @@ GitHub Repository
     v
 GitHub Actions
     |
-    | AWS Credentials
+    | Automated deployment
     v
 Amazon S3
+    |
+    v
+CloudFront (HTTPS)
     |
     v
 Live Portfolio Website
