@@ -4,533 +4,359 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Anup Shettar - Java Backend Developer and AWS Cloud Enthusiast Portfolio">
-    <title>Anup Shettar | Java & AWS Developer</title>
-
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Anup Shettar - Java Backend Developer and AWS Cloud Engineer. Explore my projects, skills and certifications.">
+    <title>Anup Shettar | Java Backend Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-</head>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
 
-<header>
-    <nav class="navbar">
+<header class="navbar">
+    <a href="#home" class="logo">AS<span>.</span></a>
 
-        <a href="#home" class="logo">Anup<span>.</span></a>
-
-        <div class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#certification">Certification</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <a href="#contact" class="nav-btn">Let's Talk ↗</a>
-
-        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
-
+    <nav id="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
     </nav>
-</header>
 
+    <a href="#contact" class="nav-button">Let's Connect ↗</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+</header>
 
 <main>
 
-<!-- HERO SECTION -->
-
-<section class="hero" id="home">
-
+<!-- HERO -->
+<section class="hero section" id="home">
     <div class="hero-content">
-
         <div class="availability">
-            <span class="dot"></span>
-            Available for Opportunities
+            <span class="status-dot"></span>
+            OPEN TO OPPORTUNITIES
         </div>
 
-        <p class="intro">HELLO, I'M</p>
+        <p class="eyebrow">HELLO, I'M</p>
 
-        <h1>Anup Shettar<span>.</span></h1>
+        <h1>Anup <span>Shettar.</span></h1>
 
-        <h2>
-            Java Backend Developer &<br>
-            <span>AWS Cloud Enthusiast</span>
+        <h2>Java Backend Developer <br>
+            <span class="gradient-text">& AWS Cloud Enthusiast</span>
         </h2>
 
         <p class="hero-description">
-            I build backend applications, REST APIs and cloud-based solutions
-            using Java, Spring Boot and AWS. Passionate about solving problems
-            and building scalable applications.
+            A Computer Science graduate passionate about building backend applications,
+            developing REST APIs, and deploying scalable solutions using Java and AWS.
+            I enjoy learning new technologies and turning ideas into working applications.
         </p>
 
         <div class="hero-buttons">
-
-            <a href="#projects" class="primary-btn">
-                Explore My Work ↗
-            </a>
-
-            <a href="#contact" class="secondary-btn">
-                Contact Me
-            </a>
-
+            <a href="#projects" class="primary-button">Explore My Work ↗</a>
+            <a href="YOUR_RESUME.pdf" class="secondary-button" target="_blank">View Resume ↓</a>
         </div>
 
         <div class="social-links">
-
-            <a href="https://github.com/Anup474" target="_blank" rel="noopener noreferrer">
-                GitHub ↗
-            </a>
-
-            <a href="https://linkedin.com/in/anup-kumar-shettar" target="_blank" rel="noopener noreferrer">
-                LinkedIn ↗
-            </a>
-
+            <a href="https://github.com/Anup474" target="_blank">GitHub ↗</a>
+            <a href="https://linkedin.com/in/anup-kumar-shettar" target="_blank">LinkedIn ↗</a>
+            <a href="mailto:YOUR_EMAIL@gmail.com">Email ↗</a>
         </div>
-
     </div>
 
-
-    <div class="hero-card">
-
-        <div class="code-window">
-
-            <div class="window-header">
-                <span></span>
-                <span></span>
-                <span></span>
-                <p>developer.java</p>
+    <div class="hero-visual">
+        <div class="profile-card">
+            <div class="card-top">
+                <span class="circle red"></span>
+                <span class="circle yellow"></span>
+                <span class="circle green"></span>
+                <span class="card-label">developer.java</span>
             </div>
 
             <div class="code-content">
-
-                <p><span class="purple">public class</span> Developer {</p>
-
-                <p class="indent">
-                    <span class="purple">String</span> name =
-                    <span class="green">"Anup Shettar"</span>;
-                </p>
-
-                <p class="indent">
-                    <span class="purple">String</span> role =
-                    <span class="green">"Java Developer"</span>;
-                </p>
-
+                <p><span class="purple">public class</span> <span class="blue">Developer</span> {</p>
                 <br>
-
-                <p class="indent">
-                    <span class="purple">String[]</span> skills = {
-                </p>
-
-                <p class="indent2">
-                    <span class="green">"Java"</span>,
-                    <span class="green">"Spring Boot"</span>,
-                </p>
-
-                <p class="indent2">
-                    <span class="green">"AWS"</span>,
-                    <span class="green">"Docker"</span>
-                </p>
-
-                <p class="indent">};</p>
-
+                <p>&nbsp;&nbsp;<span class="purple">String</span> name = <span class="green-text">"Anup"</span>;</p>
+                <p>&nbsp;&nbsp;<span class="purple">String</span> role = <span class="green-text">"Backend Developer"</span>;</p>
+                <p>&nbsp;&nbsp;<span class="purple">String</span> language = <span class="green-text">"Java"</span>;</p>
                 <br>
-
-                <p class="indent">
-                    <span class="purple">void</span> build() {
-                </p>
-
-                <p class="indent2">
-                    System.out.println(
-                    <span class="green">"Building the future!"</span>);
-                </p>
-
-                <p class="indent">}</p>
-
+                <p>&nbsp;&nbsp;<span class="purple">String[]</span> skills = {</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green-text">"Spring Boot"</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green-text">"AWS"</span>,</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="green-text">"MySQL"</span></p>
+                <p>&nbsp;&nbsp;};</p>
+                <br>
+                <p>&nbsp;&nbsp;<span class="purple">void</span> <span class="blue">buildFuture</span>() {</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;keepLearning();</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;keepBuilding();</p>
+                <p>&nbsp;&nbsp;}</p>
                 <p>}</p>
-
             </div>
 
+            <div class="code-footer">
+                <span>● Available for opportunities</span>
+                <span>Java · AWS</span>
+            </div>
         </div>
 
-        <div class="floating-badge">
-            ☁️ AWS Cloud
-        </div>
-
+        <div class="floating-tag tag-one">☁ AWS Cloud</div>
+        <div class="floating-tag tag-two">⚡ Spring Boot</div>
     </div>
-
 </section>
 
-
-<!-- ABOUT SECTION -->
-
-<section class="about section" id="about">
-
-    <div class="section-label">01 / ABOUT ME</div>
-
-    <h2>Building solutions with <span>code & cloud.</span></h2>
-
-    <div class="about-content">
-
-        <p>
-            I'm Anup Shettar, a Computer Science graduate from
-            Akshaya Institute of Technology, passionate about
-            backend development and cloud computing.
-        </p>
-
-        <p>
-            I enjoy building applications using Java and Spring Boot
-            and deploying them using AWS services.
-            My interests include REST API development, database management,
-            serverless architecture, cloud deployment and DevOps.
-        </p>
-
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+    <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
     </div>
 
-    <div class="stats">
+    <div class="about-grid">
+        <div class="about-text">
+            <h3>Building solutions through code and curiosity.</h3>
 
-        <div>
-            <h3>8.1</h3>
-            <p>CGPA</p>
+            <p>
+                I'm a Computer Science graduate from Akshaya Institute of Technology,
+                with a strong interest in backend development and cloud technologies.
+            </p>
+
+            <p>
+                I work with Java, Spring Boot, REST APIs, and MySQL to build backend
+                applications. I also explore AWS services and DevOps practices to
+                understand how applications are deployed and maintained in the cloud.
+            </p>
+
+            <p>
+                My goal is to continuously improve my technical skills and contribute
+                to real-world software development projects.
+            </p>
         </div>
 
-        <div>
-            <h3>5+</h3>
-            <p>Projects</p>
+        <div class="education-card">
+            <div class="education-icon">🎓</div>
+            <p class="card-label">EDUCATION</p>
+            <h3>B.E. Computer Science</h3>
+            <p>Akshaya Institute of Technology</p>
+            <div class="education-details">
+                <span>Graduation: 2026</span>
+                <span class="cgpa">CGPA 8.1</span>
+            </div>
         </div>
-
-        <div>
-            <h3>AWS</h3>
-            <p>Cloud Skills</p>
-        </div>
-
     </div>
-
 </section>
 
-
-<!-- SKILLS SECTION -->
-
-<section class="skills section" id="skills">
-
-    <div class="section-label">02 / TECHNICAL SKILLS</div>
-
-    <h2>My Technical <span>Toolkit.</span></h2>
+<!-- SKILLS -->
+<section class="section" id="skills">
+    <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+        <p class="section-description">Technologies and tools I use to build and deploy applications.</p>
+    </div>
 
     <div class="skills-grid">
-
         <div class="skill-card">
-            <h3>☕ Java</h3>
-            <p>Core Java, OOP, Collections, DSA</p>
+            <div class="skill-icon">☕</div>
+            <h3>Backend Development</h3>
+            <p>Java · Spring Boot · REST APIs · OOP · JDBC</p>
         </div>
 
         <div class="skill-card">
-            <h3>⚙️ Backend</h3>
-            <p>Spring Boot, REST APIs, MVC</p>
+            <div class="skill-icon">🗄️</div>
+            <h3>Database</h3>
+            <p>MySQL · SQL · Spring Data JPA · Redis</p>
         </div>
 
         <div class="skill-card">
-            <h3>☁️ AWS</h3>
-            <p>EC2, S3, Lambda, API Gateway, CloudFront</p>
+            <div class="skill-icon">☁️</div>
+            <h3>Cloud & DevOps</h3>
+            <p>AWS · EC2 · S3 · Lambda · API Gateway · DynamoDB · CloudFront</p>
         </div>
 
         <div class="skill-card">
-            <h3>🗄️ Database</h3>
-            <p>MySQL, DynamoDB, SQL</p>
+            <div class="skill-icon">⚙️</div>
+            <h3>Development Tools</h3>
+            <p>Git · GitHub · Maven · Docker · GitHub Actions</p>
         </div>
 
         <div class="skill-card">
-            <h3>🐳 DevOps</h3>
-            <p>Docker, Git, GitHub Actions, Maven</p>
+            <div class="skill-icon">🐍</div>
+            <h3>Programming & ML</h3>
+            <p>Python · Machine Learning · Linear Regression</p>
         </div>
 
         <div class="skill-card">
-            <h3>📊 Other</h3>
-            <p>Python, Machine Learning, Linear Regression</p>
+            <div class="skill-icon">🧠</div>
+            <h3>Core Concepts</h3>
+            <p>Data Structures · Algorithms · DBMS · System Design Basics</p>
         </div>
-
     </div>
-
 </section>
 
-
-<!-- PROJECTS SECTION -->
-
-<section class="projects section" id="projects">
-
-    <div class="section-label">03 / MY WORK</div>
-
-    <h2>Featured <span>Projects.</span></h2>
-
-    <p class="section-description">
-        Applications and solutions I've developed using backend technologies,
-        cloud computing and machine learning.
-    </p>
+<!-- PROJECTS -->
+<section class="section projects-section" id="projects">
+    <div class="section-heading">
+        <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p class="section-description">A selection of applications and projects I've worked on.</p>
+    </div>
 
     <div class="projects-grid">
 
-
-        <!-- PROJECT 1 -->
-
-        <article class="project-card featured">
-
-            <div class="project-number">01</div>
-
+        <article class="project-card">
+            <div class="project-number">01 / CLOUD</div>
             <div class="project-icon">☁️</div>
-
             <h3>Serverless User API</h3>
-
             <p>
-                Developed a serverless backend application using Java and AWS.
-                Implemented user API operations with AWS Lambda,
-                API Gateway and DynamoDB.
+                Developed a serverless backend application using Java and AWS services.
+                Implemented API endpoints with Lambda and API Gateway, using DynamoDB
+                for data storage.
             </p>
-
-            <div class="tags">
-                <span>Java 21</span>
-                <span>AWS Lambda</span>
-                <span>API Gateway</span>
-                <span>DynamoDB</span>
+            <div class="tech-list">
+                <span>Java 21</span><span>AWS Lambda</span><span>API Gateway</span><span>DynamoDB</span>
             </div>
-
-            <a href="https://github.com/Anup474/serverless-message-app"
-               target="_blank" rel="noopener noreferrer" class="project-link">
-                View on GitHub ↗
-            </a>
-
+            <a href="https://github.com/Anup474/serverless-message-app" target="_blank" class="project-link">View on GitHub ↗</a>
         </article>
 
-
-        <!-- PROJECT 2 -->
-
         <article class="project-card">
-
-            <div class="project-number">02</div>
-
+            <div class="project-number">02 / BACKEND</div>
             <div class="project-icon">🛒</div>
-
             <h3>E-Commerce Application</h3>
-
             <p>
-                Developed a backend e-commerce application using Spring Boot.
-                Implemented layered architecture with controllers,
-                services, repositories and MySQL database integration.
+                Built a Java-based e-commerce application using Spring Boot and
+                Spring Data JPA, following a layered architecture with controller,
+                service and repository components.
             </p>
-
-            <div class="tags">
-                <span>Java</span>
-                <span>Spring Boot</span>
-                <span>MySQL</span>
-                <span>Spring Data JPA</span>
+            <div class="tech-list">
+                <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JPA</span>
             </div>
-
-            <a href="https://github.com/Anup474/e-commerce-project"
-               target="_blank" rel="noopener noreferrer" class="project-link">
-                View on GitHub ↗
-            </a>
-
+            <a href="https://github.com/Anup474/e-commerce-project" target="_blank" class="project-link">View on GitHub ↗</a>
         </article>
 
-
-        <!-- PROJECT 3 -->
-
         <article class="project-card">
-
-            <div class="project-number">03</div>
-
+            <div class="project-number">03 / REAL-TIME</div>
             <div class="project-icon">💬</div>
-
             <h3>Real-Time Chat Application</h3>
-
             <p>
-                Developed a real-time messaging application using
-                Spring Boot and WebSocket. Integrated MySQL and Redis,
-                containerized using Docker and deployed on AWS EC2.
+                Developed a real-time messaging application using WebSocket and
+                STOMP. Integrated MySQL and Redis and deployed the application
+                on AWS EC2 using Docker.
             </p>
-
-            <div class="tags">
-                <span>Java</span>
-                <span>Spring Boot</span>
-                <span>WebSocket</span>
-                <span>Redis</span>
-                <span>Docker</span>
-                <span>AWS EC2</span>
+            <div class="tech-list">
+                <span>Spring Boot</span><span>WebSocket</span><span>Redis</span><span>AWS EC2</span>
             </div>
-
-            <a href="https://github.com/Anup474/springboot-chat-app"
-               target="_blank" rel="noopener noreferrer" class="project-link">
-                View on GitHub ↗
-            </a>
-
+            <a href="https://github.com/Anup474/springboot-chat-app" target="_blank" class="project-link">View on GitHub ↗</a>
         </article>
 
-
-        <!-- PROJECT 4 -->
-
         <article class="project-card">
-
-            <div class="project-number">04</div>
-
+            <div class="project-number">04 / CLOUD & DEVOPS</div>
             <div class="project-icon">🌐</div>
-
             <h3>AWS Portfolio Website</h3>
-
             <p>
-                Hosted a static portfolio website on Amazon S3 and configured
-                CloudFront for content delivery. Automated deployment using
-                GitHub Actions CI/CD workflow.
+                Hosted a static portfolio website on Amazon S3, distributed
+                content through CloudFront, and configured GitHub Actions
+                for automated deployment.
             </p>
-
-            <div class="tags">
-                <span>AWS S3</span>
-                <span>CloudFront</span>
-                <span>GitHub Actions</span>
-                <span>CI/CD</span>
+            <div class="tech-list">
+                <span>AWS S3</span><span>CloudFront</span><span>GitHub Actions</span><span>HTML/CSS</span>
             </div>
-
-            <a href="https://github.com/Anup474/aws-s3-portfolio-website"
-               target="_blank" rel="noopener noreferrer" class="project-link">
-                View on GitHub ↗
-            </a>
-
+            <a href="https://github.com/Anup474/aws-s3-portfolio-website" target="_blank" class="project-link">View on GitHub ↗</a>
         </article>
-
-
-        <!-- PROJECT 5 -->
 
         <article class="project-card">
-
-            <div class="project-number">05</div>
-
-            <div class="project-icon">📈</div>
-
+            <div class="project-number">05 / MACHINE LEARNING</div>
+            <div class="project-icon">📊</div>
             <h3>House Price Prediction</h3>
-
             <p>
-                Developed a machine learning model to predict house prices
-                using a dataset obtained from Kaggle. Applied Linear Regression
-                and regularization techniques for prediction.
+                Built a machine learning project to predict house prices using
+                a Kaggle dataset. Explored Linear Regression and regularization
+                techniques for prediction.
             </p>
-
-            <div class="tags">
-                <span>Python</span>
-                <span>Machine Learning</span>
-                <span>Linear Regression</span>
-                <span>Kaggle Dataset</span>
+            <div class="tech-list">
+                <span>Python</span><span>Machine Learning</span><span>Linear Regression</span>
             </div>
-
-            <a href="https://github.com/Anup474"
-               target="_blank" rel="noopener noreferrer" class="project-link">
-                View GitHub Profile ↗
-            </a>
-
+            <a href="https://github.com/Anup474" target="_blank" class="project-link">View GitHub Profile ↗</a>
         </article>
 
     </div>
-
 </section>
 
-
-<!-- CERTIFICATION SECTION -->
-
-<section class="certification section" id="certification">
-
-    <div class="section-label">04 / CERTIFICATION</div>
-
-    <h2>My <span>Certification.</span></h2>
-
-    <div class="cert-card">
-
+<!-- CERTIFICATION -->
+<section class="section certification-section">
+    <div class="certification-card">
         <div class="cert-icon">🏅</div>
-
         <div>
-
-            <h3>AWS Certification</h3>
-
-            <p>Amazon Web Services</p>
-
-            <a href="https://www.credly.com/badges/63cbfff9-4baa-45d4-932c-1fe2d947cb71"
-               target="_blank" rel="noopener noreferrer">
-                View Credential ↗
-            </a>
-
+            <p class="eyebrow">PROFESSIONAL CERTIFICATION</p>
+            <h2>AWS Certification</h2>
+            <p>View my AWS certification and credential details.</p>
+            <a href="https://www.credly.com/badges/63cbfff9-4baa-45d4-932c-1fe2d947cb71" target="_blank" class="project-link">View Credential ↗</a>
         </div>
-
     </div>
-
 </section>
 
-
-<!-- CONTACT SECTION -->
-
-<section class="contact section" id="contact">
-
-    <div class="section-label">05 / CONTACT</div>
-
-    <h2>Let's build something <span>together.</span></h2>
-
-    <p>
-        I'm open to opportunities in Java Backend Development,
-        AWS Cloud and DevOps.
-    </p>
-
-    <div class="contact-buttons">
-
-        <a href="mailto:YOUR_EMAIL@gmail.com" class="primary-btn">
-            Email Me ↗
-        </a>
-
-        <a href="tel:+916363594748" class="secondary-btn">
-            📞 Call Me
-        </a>
-
-        <a href="https://wa.me/916363594748"
-           target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
-            WhatsApp ↗
-        </a>
-
-    </div>
-
-    <div class="contact-details">
-
-        <p>
-            Phone:
-            <a href="tel:+916363594748">+91 6363594748</a>
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have a project or opportunity? <span>Let's Talk.</span></h2>
+        <p class="section-description">
+            I'm open to entry-level opportunities in Java Backend Development,
+            AWS Cloud and DevOps.
         </p>
-
-        <p>
-            Email:
-            <a href="mailto:YOUR_EMAIL@gmail.com">anupshettar2004@gmail.com</a>
-        </p>
-
     </div>
 
-    <div class="contact-links">
+    <div class="contact-grid">
+        <a href="mailto:YOUR_EMAIL@gmail.com" class="contact-card">
+            <span class="contact-icon">✉</span>
+            <div>
+                <small>EMAIL ME</small>
+                <h3>anupshettar2004@gmail.com</h3>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
 
-        <a href="https://github.com/Anup474"
-           target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="tel:+916363594748" class="contact-card">
+            <span class="contact-icon">☎</span>
+            <div>
+                <small>CALL ME</small>
+                <h3>+91 6363594748</h3>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
 
-        <a href="https://linkedin.com/in/anup-kumar-shettar"
-           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://linkedin.com/in/anup-kumar-shettar" target="_blank" class="contact-card">
+            <span class="contact-icon">in</span>
+            <div>
+                <small>CONNECT ON</small>
+                <h3>LinkedIn</h3>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
 
+        <a href="https://github.com/Anup474" target="_blank" class="contact-card">
+            <span class="contact-icon">⌘</span>
+            <div>
+                <small>EXPLORE MY CODE</small>
+                <h3>GitHub</h3>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
     </div>
 
+    <a href="https://wa.me/916363594748" target="_blank" class="whatsapp-button">
+        Message me on WhatsApp ↗
+    </a>
 </section>
 
 </main>
 
-
-<!-- FOOTER -->
-
 <footer>
-
-    <p>© 2026 Anup Shettar. Designed & Built with ❤️</p>
-
+    <a href="#home" class="logo">AS<span>.</span></a>
+    <p>Designed & built by Anup Shettar · © 2026</p>
+    <a href="#home">Back to top ↑</a>
 </footer>
 
-
 <script src="script.js"></script>
-
 </body>
 </html>
