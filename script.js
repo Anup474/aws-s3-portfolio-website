@@ -1,56 +1,60 @@
-// Mobile navigation
+
 
 const menuBtn = document.getElementById("menuBtn");
-const navMenu = document.getElementById("navMenu");
+const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", () => {
-    navMenu.classList.toggle("active");
+
+    navLinks.classList.toggle("active");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("active") ? "✕" : "☰";
+
 });
 
 
-// Close mobile menu when a link is clicked
+// Close menu after clicking a navigation link
 
-document.querySelectorAll("#navMenu a").forEach(link => {
+document.querySelectorAll(".nav-links a").forEach(link => {
+
     link.addEventListener("click", () => {
-        navMenu.classList.remove("active");
+
+        navLinks.classList.remove("active");
+
+        menuBtn.textContent = "☰";
+
     });
+
 });
-
-
-// Automatically update footer year
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
 
 
 // Scroll reveal animation
 
-const observer = new IntersectionObserver(
-    entries => {
-        entries.forEach(entry => {
+const observer = new IntersectionObserver((entries) => {
 
-            if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                observer.unobserve(entry.target);
-            }
+    entries.forEach(entry => {
 
-        });
-    },
-    {
-        threshold: 0.12
-    }
-);
+        if (entry.isIntersecting) {
 
+            entry.target.classList.add("show");
 
-// Add reveal effect to major sections
+            observer.unobserve(entry.target);
 
-document
-    .querySelectorAll(
-        ".section-heading, .skill-card, .project-card, .stat, .cloud-content, .contact-links a"
-    )
-    .forEach(element => {
-
-        element.classList.add("reveal");
-        observer.observe(element);
+        }
 
     });
+
+}, {
+    threshold: 0.12
+});
+
+
+document.querySelectorAll(
+    ".section, .project-card, .skill-card, .hero-card"
+).forEach(element => {
+
+    element.classList.add("reveal");
+
+    observer.observe(element);
+
+});
