@@ -25,6 +25,6 @@ jobs:
       - name: Deploy to S3
         run: |
           aws s3 sync . s3://${{ vars.S3_BUCKET_NAME }} \
-          --delete \
-          --exclude ".git/*" \
-          --exclude ".github/*"
+            --delete \
+            --exclude ".git/*" \
+            --exclude ".github/*"
